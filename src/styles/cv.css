@@ -135,7 +135,7 @@ a { color: inherit; }
 .resume-project h3 { font-size: 7.8pt; }
 .resume-project p { margin: .6mm 0 0; color: #53666b; font-size: 7pt; line-height: 1.4; }
 
-@media (max-width: 760px) {
+@media screen and (max-width: 760px) {
   .cv-toolbar, .resume { width: 100%; }
   .cv-toolbar { padding-inline: 16px; }
   .resume { grid-template-columns: 1fr; min-height: 0; margin-bottom: 0; }
@@ -157,16 +157,26 @@ a { color: inherit; }
   .experience time { font-size: 10px; }
   .role, .experience ul, .resume-project p { font-size: 11px; }
 }
-@media (max-width: 440px) {
+@media screen and (max-width: 440px) {
   .cv-toolbar { flex-wrap: wrap; margin-top: 16px; }
   .toolbar-actions { width: 100%; justify-content: space-between; }
 }
 @page { size: A4; margin: 0; }
 @media print {
-  html, body { width: 210mm; min-height: 297mm; background: #fff; }
-  body { margin: 0; }
+  html, body { width: 210mm; height: 297mm; min-height: 0; background: #fff; }
+  body { margin: 0; overflow: hidden; }
   .cv-toolbar { display: none; }
-  .resume { width: 210mm; min-height: 297mm; margin: 0; box-shadow: none; }
+  .resume {
+    width: 210mm;
+    height: 297mm;
+    min-height: 0;
+    max-height: 297mm;
+    margin: 0;
+    overflow: hidden;
+    box-shadow: none;
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
   .sidebar, .content, .experience, .resume-project { break-inside: avoid; }
   * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
 }
