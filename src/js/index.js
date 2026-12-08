@@ -36,6 +36,7 @@ const i18n = {
         experienceTitle: 'Experiencia', experienceText: 'Experiencia en soporte técnico, operaciones y optimización de procesos en ambientes de alta demanda.',
         er1: 'Ingeniero Principal de Operaciones y Sistemas', e11: 'Automatización de reportes y seguimiento de KPIs con herramientas tecnológicas.', e12: 'Monitoreo de sistemas, redes internas y plataformas operativas.', e13: 'Apoyo a la optimización de procesos en entornos de alta carga operativa.',
         er2: 'Soporte de Redes y Sistemas', e21: 'Resolución de incidencias técnicas relacionadas con redes, sistemas y conectividad.', e22: 'Diagnóstico de problemas en equipos, aplicaciones y servicios de red.', e23: 'Soporte a usuarios en entornos de alto volumen.',
+        er4: 'Soporte de Redes y Sistemas', e41: 'Atención de incidentes de conectividad, redes internas y equipos de usuario.', e42: 'Diagnóstico y solución de fallas en sistemas, aplicaciones y servicios de red.', e43: 'Acompañamiento técnico a usuarios para mantener la continuidad operativa.',
         er3: 'Técnico en Telecomunicaciones', e31: 'Instalación y configuración de equipos Huawei y Nokia.', e32: 'Implementación de enlaces y cumplimiento de estándares técnicos de instalación.',
         contactTitle: 'Contacto', contactText: 'Disponible para oportunidades relacionadas con soporte técnico, automatización, operaciones tecnológicas y desarrollo junior.',
         cct1: 'Hablemos', cct2: 'Accesos rápidos', locationLabel: 'Ubicación:', btnCv2: 'Descargar CV', btnGithub2: 'Ver GitHub', btnWa2: 'Escribir por WhatsApp',
@@ -85,6 +86,7 @@ const i18n = {
         experienceTitle: 'Experience', experienceText: 'Experience in technical support, operations, and process optimization in high-demand environments.',
         er1: 'Lead Operations and Systems Engineer', e11: 'Automation of reports and KPI tracking with technology tools.', e12: 'Monitoring of systems, internal networks, and operational platforms.', e13: 'Support for process optimization in high-load operational environments.',
         er2: 'Network and Systems Support', e21: 'Resolution of technical incidents related to networks, systems, and connectivity.', e22: 'Diagnosis of issues in devices, applications, and network services.', e23: 'Support for users in high-volume environments.',
+        er4: 'Network and Systems Support', e41: 'Handled connectivity incidents, internal network issues, and end-user devices.', e42: 'Investigated and resolved faults across systems, applications, and network services.', e43: 'Provided technical assistance to users to help maintain operational continuity.',
         er3: 'Telecommunications Technician', e31: 'Installation and configuration of Huawei and Nokia equipment.', e32: 'Link implementation and compliance with technical installation standards.',
         contactTitle: 'Contact', contactText: 'Available for opportunities related to technical support, automation, technology operations, and junior development.',
         cct1: 'Let’s talk', cct2: 'Quick access', locationLabel: 'Location:', btnCv2: 'Download Resume', btnGithub2: 'View GitHub', btnWa2: 'Message on WhatsApp',
@@ -160,6 +162,10 @@ function setLanguage(lang) {
     document.getElementById('exp-2-li-1').textContent = t.e21;
     document.getElementById('exp-2-li-2').textContent = t.e22;
     document.getElementById('exp-2-li-3').textContent = t.e23;
+    document.getElementById('exp-role-4').textContent = t.er4;
+    document.getElementById('exp-4-li-1').textContent = t.e41;
+    document.getElementById('exp-4-li-2').textContent = t.e42;
+    document.getElementById('exp-4-li-3').textContent = t.e43;
     document.getElementById('exp-role-3').textContent = t.er3;
     document.getElementById('exp-3-li-1').textContent = t.e31;
     document.getElementById('exp-3-li-2').textContent = t.e32;
