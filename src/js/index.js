@@ -113,6 +113,17 @@ function handle_navbar_language(navbar_lang) {
     document.getElementById('stat4').textContent = navbar_lang.stat4;
 }
 
+function updateCvDownloadLinks(lang) {
+    const language = lang === 'en' ? 'en' : 'es';
+    const cvFile = `cv-${language}.html`;
+    const downloadName = `Harrison_Olmos_CV_${language.toUpperCase()}.html`;
+
+    document.querySelectorAll('[id^="btn-cv"]').forEach((link) => {
+        link.href = cvFile;
+        link.download = downloadName;
+    });
+}
+
 
 function setLanguage(lang) {
     localStorage.setItem('lang', lang);
@@ -121,6 +132,7 @@ function setLanguage(lang) {
 
     handle_header_language(t.header)
     handle_navbar_language(t.navbar)
+    updateCvDownloadLinks(lang)
 
     // Other    
     document.getElementById('hero-title').innerHTML = t.heroTitle;
