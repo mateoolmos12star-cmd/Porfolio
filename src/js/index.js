@@ -1,198 +1,278 @@
-const i18n = {
-    es: {
-        header: {
-            navAbout: 'Perfil',
-            navSkills: 'Habilidades',
-            navProjects: 'Proyectos',
-            navExperience: 'Experiencia',
-            navContact: 'Contacto',
-        },
-        
-        navbar: {
-            // focus
-            focusTitle: 'Enfoque principal',
-            focusText: 'Soporte técnico, automatización, operación tecnológica, análisis de datos y mejora continua.',
-
-            // stats
-            stat1: 'Años en entornos operativos y soporte',
-            stat2: 'Inglés funcional',
-            stat3: 'Automatización y scripts',
-            stat4: 'Redes, sistemas y usuarios',
-        },
-
-        // Other
-        heroTitle: 'Hola, soy <span class="accent">Harrison</span>.<br>Construyo soluciones prácticas para operaciones y tecnología.',
-        heroSubtitle: 'Profesional con experiencia en soporte técnico, automatización de procesos, análisis de datos y mejora operativa. Me enfoco en resolver problemas reales, optimizar flujos de trabajo y apoyar equipos de alto rendimiento.',
-        btnProjects: 'Ver proyectos', btnGithub: 'GitHub', btnCv: 'Descargar CV', btnWa: 'WhatsApp',
-        aboutTitle: 'Perfil profesional', aboutText: 'Tengo experiencia en operaciones tecnológicas, soporte técnico, análisis de datos y automatización de reportes. He trabajado en entornos de alta demanda, mejorando procesos y ayudando a mantener la continuidad operativa.',
-        skillsTitle: 'Habilidades', skillsText: 'Una combinación de soporte técnico, operación, automatización y bases de desarrollo que me permite aportar rápido en equipos tecnológicos.',
-        skillsCard1: 'Lenguajes y desarrollo', skillsCard2: 'Soporte y operación', skillsCard3: 'Sistemas operativos',
-        chip1: 'Soporte IT', chip2: 'Redes', chip3: 'Monitoreo de KPIs', chip4: 'Automatización', chip5: 'Excel Intermedio', chip6: 'Inglés B2',
-        projectsTitle: 'Proyectos destacados', projectsText: 'Proyectos enfocados en automatización, monitoreo y soporte, alineados con mi experiencia real en operaciones.',
-        p1t: 'Automatización de reportes operativos', p1x: 'Diseñé flujos de trabajo con Excel y Python para reducir tareas manuales, ordenar información y facilitar el seguimiento de resultados e indicadores.',
-        p2t: 'Monitoreo y soporte técnico', p2x: 'Implementé mejoras para el monitoreo de equipos, control de redes internas y apoyo a plataformas utilizadas en operación de call center.',
-        p3t: 'Generador D93 TXT y validación automática', p3x: 'Desarrollé un script en Python para leer plantillas Excel, validar estructuras D93, generar archivos TXT con formato exacto, detectar errores en líneas y empaquetar la salida final automáticamente.',
-        p4t: 'Portafolio personal web', p4x: 'Desarrollé este sitio como una vitrina profesional para centralizar experiencia, habilidades, proyectos y acceso directo a mi CV y LinkedIn.',
-        experienceTitle: 'Experiencia', experienceText: 'Experiencia en soporte técnico, operaciones y optimización de procesos en ambientes de alta demanda.',
-        er1: 'Ingeniero Principal de Operaciones y Sistemas', e11: 'Automatización de reportes y seguimiento de KPIs con herramientas tecnológicas.', e12: 'Monitoreo de sistemas, redes internas y plataformas operativas.', e13: 'Apoyo a la optimización de procesos en entornos de alta carga operativa.',
-        er2: 'Soporte de Redes y Sistemas', e21: 'Resolución de incidencias técnicas relacionadas con redes, sistemas y conectividad.', e22: 'Diagnóstico de problemas en equipos, aplicaciones y servicios de red.', e23: 'Soporte a usuarios en entornos de alto volumen.',
-        er4: 'Soporte de Redes y Sistemas', e41: 'Atención de incidentes de conectividad, redes internas y equipos de usuario.', e42: 'Diagnóstico y solución de fallas en sistemas, aplicaciones y servicios de red.', e43: 'Acompañamiento técnico a usuarios para mantener la continuidad operativa.',
-        er3: 'Técnico en Telecomunicaciones', e31: 'Instalación y configuración de equipos Huawei y Nokia.', e32: 'Implementación de enlaces y cumplimiento de estándares técnicos de instalación.',
-        contactTitle: 'Contacto', contactText: 'Disponible para oportunidades relacionadas con soporte técnico, automatización, operaciones tecnológicas y desarrollo junior.',
-        cct1: 'Hablemos', cct2: 'Accesos rápidos', locationLabel: 'Ubicación:', btnCv2: 'Descargar CV', btnGithub2: 'Ver GitHub', btnWa2: 'Escribir por WhatsApp',
-        footer: '© 2026 Harrison Olmos · Portfolio profesional'
-
-        // about: {}
-        // main {
-        //     professional_profile: {}
-
-        // }
-    },
-    en: {
-        header: {
-            navAbout: 'About',
-            navSkills: 'Skills',
-            navProjects: 'Projects',
-            navExperience: 'Experience',
-            navContact: 'Contact',
-        },
-        
-        navbar: {
-            // focus
-            focusTitle: 'Main focus',
-            focusText: 'Technical support, automation, technology operations, data analysis, and continuous improvement.',
-
-            // stats
-            stat1: 'Years in operational and support environments',
-            stat2: 'Working English',
-            stat3: 'Automation and scripting',
-            stat4: 'Networks, systems, and users',
-        },
-
-
-        // other
-        heroTitle: 'Hi, I am <span class="accent">Harrison</span>.<br>I build practical solutions for operations and technology.',
-        heroSubtitle: 'Professional with experience in technical support, process automation, data analysis, and operational improvement. I focus on solving real problems, optimizing workflows, and supporting high-performance teams.',
-        btnProjects: 'View projects', btnGithub: 'GitHub', btnCv: 'Download Resume', btnWa: 'WhatsApp',
-        aboutTitle: 'Professional profile', aboutText: 'I have experience in technology operations, technical support, data analysis, and report automation. I have worked in high-demand environments, improving processes and helping maintain operational continuity.',
-        skillsTitle: 'Skills', skillsText: 'A combination of technical support, operations, automation, and development foundations that allows me to contribute quickly in technology teams.',
-        skillsCard1: 'Languages and development', skillsCard2: 'Support and operations', skillsCard3: 'Operating systems',
-        chip1: 'IT Support', chip2: 'Networks', chip3: 'KPI Monitoring', chip4: 'Automation', chip5: 'Intermediate Excel', chip6: 'English B2',
-        projectsTitle: 'Featured projects', projectsText: 'Projects focused on automation, monitoring, and support, aligned with my real operational experience.',
-        p1t: 'Operational reporting automation', p1x: 'I designed workflows with Excel and Python to reduce manual tasks, organize information, and improve the tracking of results and indicators.',
-        p2t: 'Monitoring and technical support', p2x: 'I implemented improvements for equipment monitoring, internal network control, and support for platforms used in call center operations.',
-        p3t: 'D93 TXT generator and automatic validation', p3x: 'I developed a Python script to read Excel templates, validate D93 structures, generate TXT files with exact formatting, detect line errors, and automatically package the final output.',
-        p4t: 'Personal web portfolio', p4x: 'I built this site as a professional showcase to centralize experience, skills, projects, and direct access to my resume and LinkedIn.',
-        experienceTitle: 'Experience', experienceText: 'Experience in technical support, operations, and process optimization in high-demand environments.',
-        er1: 'Lead Operations and Systems Engineer', e11: 'Automation of reports and KPI tracking with technology tools.', e12: 'Monitoring of systems, internal networks, and operational platforms.', e13: 'Support for process optimization in high-load operational environments.',
-        er2: 'Network and Systems Support', e21: 'Resolution of technical incidents related to networks, systems, and connectivity.', e22: 'Diagnosis of issues in devices, applications, and network services.', e23: 'Support for users in high-volume environments.',
-        er4: 'Network and Systems Support', e41: 'Handled connectivity incidents, internal network issues, and end-user devices.', e42: 'Investigated and resolved faults across systems, applications, and network services.', e43: 'Provided technical assistance to users to help maintain operational continuity.',
-        er3: 'Telecommunications Technician', e31: 'Installation and configuration of Huawei and Nokia equipment.', e32: 'Link implementation and compliance with technical installation standards.',
-        contactTitle: 'Contact', contactText: 'Available for opportunities related to technical support, automation, technology operations, and junior development.',
-        cct1: 'Let’s talk', cct2: 'Quick access', locationLabel: 'Location:', btnCv2: 'Download Resume', btnGithub2: 'View GitHub', btnWa2: 'Message on WhatsApp',
-        footer: '© 2026 Harrison Olmos · Professional portfolio'
-    }
+const translations = {
+  es: {
+    title: "Harrison Mateo Olmos Forero | Portafolio",
+    "nav-label": "Navegación principal",
+    skip: "Saltar al contenido",
+    menu: "Abrir menú",
+    "nav-about": "Perfil",
+    "nav-experience": "Experiencia",
+    "nav-skills": "Habilidades",
+    "nav-projects": "Proyectos",
+    "nav-contact": "Contacto",
+    availability: "Abierto a oportunidades",
+    "hero-kicker": "Soporte técnico · Automatización · Operaciones tecnológicas",
+    "hero-title": 'Hola, soy <span class="text-gradient">Harrison</span>.<br>Conecto tecnología con operaciones que funcionan.',
+    "hero-description": "Profesional en soporte técnico y operaciones tecnológicas, con experiencia en automatización de reportes, monitoreo y mejora de procesos.",
+    "cta-projects": "Explorar proyectos",
+    "cta-cv": "Ver hoja de vida",
+    "cta-whatsapp": "WhatsApp",
+    "profile-label": "PERFIL PROFESIONAL",
+    "profile-photo": "Foto de Harrison Mateo Olmos Forero",
+    "profile-role": "Soporte Técnico | Automatización | Operaciones Tecnológicas",
+    "education-label": "Formación",
+    "education-value": "Ingeniería de Sistemas · CUN · 2020–2025<br>Técnico en Sistemas · SENA",
+    "languages-label": "Idiomas",
+    "languages-value": "Español nativo · Inglés B2",
+    "about-label": "SOBRE MÍ",
+    "about-eyebrow": "Perfil profesional",
+    "about-title": 'Tecnología confiable.<br><span class="text-gradient">Operaciones más claras.</span>',
+    "about-text": "He trabajado en entornos de soporte y operación de alta demanda, atendiendo sistemas y redes, monitoreando indicadores y automatizando reportes. Me enfoco en resolver problemas con criterio, documentar procesos y facilitar el trabajo de los equipos.",
+    "about-link": "Conoce mi experiencia",
+    "experience-label": "TRAYECTORIA",
+    "experience-eyebrow": "Experiencia profesional",
+    "experience-title": "Experiencia que resuelve.",
+    "experience-note": "Soporte · Sistemas · Operaciones",
+    "konecta-role": "Soporte de Redes y Sistemas",
+    "year-2026": "2026",
+    "callpeople-role": "Ingeniero Principal de Operaciones y Sistemas",
+    "callpeople-1": "Automatización de reportes y seguimiento de indicadores.",
+    "callpeople-2": "Monitoreo de sistemas y redes.",
+    "callpeople-3": "Optimización de procesos operativos.",
+    "teleperformance-role": "Soporte de Redes y Sistemas",
+    "serviflocar-role": "Técnico en Telecomunicaciones",
+    "serviflocar-1": "Instalación y configuración de equipos Huawei y Nokia.",
+    "serviflocar-2": "Implementación de enlaces.",
+    "skills-label": "CAPACIDADES",
+    "skills-eyebrow": "Herramientas de trabajo",
+    "skills-title": "Conocimiento práctico.",
+    "skills-dev": "Desarrollo y datos",
+    "skills-ops": "Soporte y operación",
+    "skills-systems": "Sistemas e idiomas",
+    "skill-support": "Soporte IT",
+    "skill-networks": "Redes",
+    "skill-automation": "Automatización",
+    "skill-monitoring": "Monitoreo de indicadores",
+    "skill-spanish": "Español nativo",
+    "skill-english": "Inglés B2 conversacional",
+    "projects-label": "TRABAJO DESTACADO",
+    "projects-eyebrow": "Proyectos y casos profesionales",
+    "projects-title": "Ideas llevadas a la operación.",
+    "projects-note": "Casos basados en la experiencia descrita",
+    "project-image-1": "Ilustración esquemática de reportes e indicadores",
+    "project-image-2": "Ilustración esquemática de nodos y conexiones de red",
+    "project-image-3": "Ilustración esquemática de validación de datos y código",
+    "project-image-4": "Ilustración esquemática de una página web",
+    "project-category-ops": "AUTOMATIZACIÓN · OPERACIONES",
+    "project-category-support": "SOPORTE · SISTEMAS",
+    "project-category-automation": "PYTHON · VALIDACIÓN",
+    "project-category-web": "DESARROLLO WEB",
+    "project-1-title": "Automatización de reportes",
+    "project-1-text": "Flujos con Excel y Python para organizar información y facilitar el seguimiento de resultados e indicadores.",
+    "project-2-title": "Monitoreo y soporte técnico",
+    "project-2-text": "Seguimiento de equipos, redes internas y plataformas utilizadas en operaciones de contact center.",
+    "project-3-title": "Generador D93 TXT",
+    "project-3-text": "Script para leer plantillas Excel, validar estructuras D93 y generar archivos TXT con formato definido.",
+    "project-4-title": "Portafolio personal",
+    "project-4-text": "Este sitio reúne perfil, experiencia, habilidades y acceso a la hoja de vida.",
+    "project-contact": "Consultar proyecto",
+    "project-repo": "Ver repositorio",
+    "project-disclaimer": "Las visualizaciones son ilustraciones esquemáticas, no capturas de las herramientas. Los casos sin repositorio público se pueden consultar por correo.",
+    "contact-label": "CONTACTO",
+    "contact-eyebrow": "¿Hablamos?",
+    "contact-title": 'Disponible para<br><span class="text-gradient">nuevos retos.</span>',
+    "contact-text": "Abierto a oportunidades en soporte técnico, automatización y operaciones tecnológicas.",
+    "contact-email-label": "ESCRÍBEME",
+    "contact-phone-co": "COLOMBIA",
+    "contact-phone-ec": "ECUADOR",
+    "contact-whatsapp": "MENSAJE",
+    footer: "Soporte técnico · Automatización · Operaciones tecnológicas"
+  },
+  en: {
+    title: "Harrison Mateo Olmos Forero | Portfolio",
+    "nav-label": "Main navigation",
+    skip: "Skip to content",
+    menu: "Open menu",
+    "nav-about": "About",
+    "nav-experience": "Experience",
+    "nav-skills": "Skills",
+    "nav-projects": "Projects",
+    "nav-contact": "Contact",
+    availability: "Open to opportunities",
+    "hero-kicker": "Technical support · Automation · Technology operations",
+    "hero-title": 'Hi, I’m <span class="text-gradient">Harrison</span>.<br>I connect technology with operations that work.',
+    "hero-description": "Technical support and technology operations professional with experience in report automation, monitoring, and process improvement.",
+    "cta-projects": "Explore projects",
+    "cta-cv": "View resume",
+    "cta-whatsapp": "WhatsApp",
+    "profile-label": "PROFESSIONAL PROFILE",
+    "profile-photo": "Photo of Harrison Mateo Olmos Forero",
+    "profile-role": "Technical Support | Automation | Technology Operations",
+    "education-label": "Education",
+    "education-value": "Systems Engineering · CUN · 2020–2025<br>Systems Technician · SENA",
+    "languages-label": "Languages",
+    "languages-value": "Native Spanish · Conversational English B2",
+    "about-label": "ABOUT ME",
+    "about-eyebrow": "Professional profile",
+    "about-title": 'Reliable technology.<br><span class="text-gradient">Clearer operations.</span>',
+    "about-text": "I have worked in high-demand support and operations environments, supporting systems and networks, monitoring indicators, and automating reports. I focus on practical problem-solving, documenting processes, and making teams’ work easier.",
+    "about-link": "Explore my experience",
+    "experience-label": "CAREER",
+    "experience-eyebrow": "Professional experience",
+    "experience-title": "Experience that gets things done.",
+    "experience-note": "Support · Systems · Operations",
+    "konecta-role": "Network and Systems Support",
+    "year-2026": "2026",
+    "callpeople-role": "Lead Operations and Systems Engineer",
+    "callpeople-1": "Report automation and performance indicator tracking.",
+    "callpeople-2": "Systems and network monitoring.",
+    "callpeople-3": "Operational process optimization.",
+    "teleperformance-role": "Network and Systems Support",
+    "serviflocar-role": "Telecommunications Technician",
+    "serviflocar-1": "Installation and configuration of Huawei and Nokia equipment.",
+    "serviflocar-2": "Link implementation.",
+    "skills-label": "CAPABILITIES",
+    "skills-eyebrow": "Tools of the trade",
+    "skills-title": "Practical knowledge.",
+    "skills-dev": "Development and data",
+    "skills-ops": "Support and operations",
+    "skills-systems": "Systems and languages",
+    "skill-support": "IT support",
+    "skill-networks": "Networks",
+    "skill-automation": "Automation",
+    "skill-monitoring": "Indicator monitoring",
+    "skill-spanish": "Native Spanish",
+    "skill-english": "Conversational English B2",
+    "projects-label": "SELECTED WORK",
+    "projects-eyebrow": "Projects and professional case studies",
+    "projects-title": "Ideas put into operation.",
+    "projects-note": "Cases based on the experience described",
+    "project-image-1": "Schematic illustration of reports and indicators",
+    "project-image-2": "Schematic illustration of network nodes and connections",
+    "project-image-3": "Schematic illustration of data validation and code",
+    "project-image-4": "Schematic illustration of a web page",
+    "project-category-ops": "AUTOMATION · OPERATIONS",
+    "project-category-support": "SUPPORT · SYSTEMS",
+    "project-category-automation": "PYTHON · VALIDATION",
+    "project-category-web": "WEB DEVELOPMENT",
+    "project-1-title": "Report automation",
+    "project-1-text": "Excel and Python workflows to organize information and support tracking results and indicators.",
+    "project-2-title": "Monitoring and technical support",
+    "project-2-text": "Monitoring equipment, internal networks, and platforms used in contact center operations.",
+    "project-3-title": "D93 TXT generator",
+    "project-3-text": "A script to read Excel templates, validate D93 structures, and generate TXT files in a defined format.",
+    "project-4-title": "Personal portfolio",
+    "project-4-text": "This site brings together my profile, experience, skills, and resume.",
+    "project-contact": "Ask about this project",
+    "project-repo": "View repository",
+    "project-disclaimer": "Visuals are schematic illustrations, not tool screenshots. Cases without a public repository can be discussed by email.",
+    "contact-label": "CONTACT",
+    "contact-eyebrow": "Let’s talk",
+    "contact-title": 'Open to<br><span class="text-gradient">new challenges.</span>',
+    "contact-text": "Open to technical support, automation, and technology operations opportunities.",
+    "contact-email-label": "EMAIL ME",
+    "contact-phone-co": "COLOMBIA",
+    "contact-phone-ec": "ECUADOR",
+    "contact-whatsapp": "MESSAGE",
+    footer: "Technical support · Automation · Technology operations"
+  }
 };
 
-function handle_header_language(header_lang) {
-    // Header
-    document.getElementById('nav-about').textContent = header_lang.navAbout;
-    document.getElementById('nav-skills').textContent = header_lang.navSkills;
-    document.getElementById('nav-projects').textContent = header_lang.navProjects;
-    document.getElementById('nav-experience').textContent = header_lang.navExperience;
-    document.getElementById('nav-contact').textContent = header_lang.navContact;
+const languageStorageKey = "lang";
+
+function getPreferredLanguage() {
+  try {
+    return window.localStorage.getItem(languageStorageKey) === "en" ? "en" : "es";
+  } catch (error) {
+    console.warn("Could not read the saved portfolio language.", error);
+    return "es";
+  }
 }
 
-function handle_navbar_language(navbar_lang) {
-    // navbar
-    document.getElementById('focus-title').textContent = navbar_lang.focusTitle;
-    document.getElementById('focus-text').textContent = navbar_lang.focusText;
-    document.getElementById('stat1').textContent = navbar_lang.stat1;
-    document.getElementById('stat2').textContent = navbar_lang.stat2;
-    document.getElementById('stat3').textContent = navbar_lang.stat3;
-    document.getElementById('stat4').textContent = navbar_lang.stat4;
+function setLanguage(language) {
+  const selectedLanguage = language === "en" ? "en" : "es";
+  const dictionary = translations[selectedLanguage];
+  document.documentElement.lang = selectedLanguage;
+  document.title = dictionary.title;
+
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    const translation = dictionary[element.dataset.i18n];
+    if (translation !== undefined) element.textContent = translation;
+  });
+
+  document.querySelectorAll("[data-i18n-html]").forEach((element) => {
+    const translation = dictionary[element.dataset.i18nHtml];
+    if (translation !== undefined) element.innerHTML = translation;
+  });
+
+  document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
+    const translation = dictionary[element.dataset.i18nAria];
+    if (translation !== undefined) element.setAttribute("aria-label", translation);
+  });
+
+  document.querySelectorAll("[data-language]").forEach((button) => {
+    const isActive = button.dataset.language === selectedLanguage;
+    button.classList.toggle("is-active", isActive);
+    button.setAttribute("aria-pressed", String(isActive));
+  });
+
+  document.querySelectorAll("[data-cv-link]").forEach((link) => {
+    link.href = `cv-${selectedLanguage}.html`;
+  });
+
+  try {
+    window.localStorage.setItem(languageStorageKey, selectedLanguage);
+  } catch (error) {
+    console.warn("Could not save the selected portfolio language.", error);
+  }
 }
 
-function updateCvDownloadLinks(lang) {
-    const language = lang === 'en' ? 'en' : 'es';
-    const cvFile = `cv-${language}.html`;
-    const downloadName = `Harrison_Olmos_CV_${language.toUpperCase()}.html`;
+function closeMenu() {
+  const toggle = document.getElementById("menu-toggle");
+  const panel = document.getElementById("nav-panel");
+  toggle.setAttribute("aria-expanded", "false");
+  panel.classList.remove("is-open");
+}
 
-    document.querySelectorAll('[id^="btn-cv"]').forEach((link) => {
-        link.href = cvFile;
-        link.download = downloadName;
+document.addEventListener("DOMContentLoaded", () => {
+  const toggle = document.getElementById("menu-toggle");
+  const panel = document.getElementById("nav-panel");
+  const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+
+  setLanguage(getPreferredLanguage());
+  document.getElementById("current-year").textContent = String(new Date().getFullYear());
+
+  document.querySelectorAll("[data-language]").forEach((button) => {
+    button.addEventListener("click", () => setLanguage(button.dataset.language));
+  });
+
+  toggle.addEventListener("click", () => {
+    const isOpen = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+    panel.classList.toggle("is-open", !isOpen);
+  });
+
+  panel.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeMenu();
+  });
+
+  document.querySelectorAll(".project-card").forEach((card) => {
+    card.addEventListener("pointermove", (event) => {
+      if (!finePointer.matches) return;
+      const bounds = card.getBoundingClientRect();
+      card.style.setProperty("--glow-x", `${event.clientX - bounds.left}px`);
+      card.style.setProperty("--glow-y", `${event.clientY - bounds.top}px`);
     });
-}
 
+    card.addEventListener("click", (event) => {
+      if (event.target.closest("a")) return;
+      card.classList.toggle("is-selected");
+    });
 
-function setLanguage(lang) {
-    localStorage.setItem('lang', lang);
-    document.documentElement.lang = lang;
-    const t = i18n[lang];
-
-    handle_header_language(t.header)
-    handle_navbar_language(t.navbar)
-    updateCvDownloadLinks(lang)
-
-    // Other    
-    document.getElementById('hero-title').innerHTML = t.heroTitle;
-    document.getElementById('hero-subtitle').textContent = t.heroSubtitle;
-    document.getElementById('btn-projects').textContent = t.btnProjects;
-    document.getElementById('btn-github').textContent = t.btnGithub;
-    document.getElementById('btn-cv').textContent = t.btnCv;
-    document.getElementById('btn-wa').textContent = t.btnWa;
-    document.getElementById('about-title').textContent = t.aboutTitle;
-    document.getElementById('about-text').textContent = t.aboutText;
-    document.getElementById('skills-title').textContent = t.skillsTitle;
-    document.getElementById('skills-text').textContent = t.skillsText;
-    document.getElementById('skills-card-1').textContent = t.skillsCard1;
-    document.getElementById('skills-card-2').textContent = t.skillsCard2;
-    document.getElementById('skills-card-3').textContent = t.skillsCard3;
-    document.getElementById('chip-support-1').textContent = t.chip1;
-    document.getElementById('chip-support-2').textContent = t.chip2;
-    document.getElementById('chip-support-3').textContent = t.chip3;
-    document.getElementById('chip-support-4').textContent = t.chip4;
-    document.getElementById('chip-support-5').textContent = t.chip5;
-    document.getElementById('chip-support-6').textContent = t.chip6;
-    document.getElementById('projects-title').textContent = t.projectsTitle;
-    document.getElementById('projects-text').textContent = t.projectsText;
-    document.getElementById('project-1-title').textContent = t.p1t;
-    document.getElementById('project-1-text').textContent = t.p1x;
-    document.getElementById('project-2-title').textContent = t.p2t;
-    document.getElementById('project-2-text').textContent = t.p2x;
-    document.getElementById('project-3-title').textContent = t.p3t;
-    document.getElementById('project-3-text').textContent = t.p3x;
-    document.getElementById('project-4-title').textContent = t.p4t;
-    document.getElementById('project-4-text').textContent = t.p4x;
-    document.getElementById('experience-title').textContent = t.experienceTitle;
-    document.getElementById('experience-text').textContent = t.experienceText;
-    document.getElementById('exp-role-1').textContent = t.er1;
-    document.getElementById('exp-1-li-1').textContent = t.e11;
-    document.getElementById('exp-1-li-2').textContent = t.e12;
-    document.getElementById('exp-1-li-3').textContent = t.e13;
-    document.getElementById('exp-role-2').textContent = t.er2;
-    document.getElementById('exp-2-li-1').textContent = t.e21;
-    document.getElementById('exp-2-li-2').textContent = t.e22;
-    document.getElementById('exp-2-li-3').textContent = t.e23;
-    document.getElementById('exp-role-4').textContent = t.er4;
-    document.getElementById('exp-4-li-1').textContent = t.e41;
-    document.getElementById('exp-4-li-2').textContent = t.e42;
-    document.getElementById('exp-4-li-3').textContent = t.e43;
-    document.getElementById('exp-role-3').textContent = t.er3;
-    document.getElementById('exp-3-li-1').textContent = t.e31;
-    document.getElementById('exp-3-li-2').textContent = t.e32;
-    document.getElementById('contact-title').textContent = t.contactTitle;
-    document.getElementById('contact-text').textContent = t.contactText;
-    document.getElementById('contact-card-title-1').textContent = t.cct1;
-    document.getElementById('contact-card-title-2').textContent = t.cct2;
-    document.getElementById('contact-location-label').textContent = t.locationLabel;
-    document.getElementById('btn-cv-2').textContent = t.btnCv2;
-    document.getElementById('btn-github-2').textContent = t.btnGithub2;
-    document.getElementById('btn-wa-2').textContent = t.btnWa2;
-    document.getElementById('footer-text').textContent = t.footer;
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-    const saved = localStorage.getItem('lang') || 'es';
-    setLanguage(saved);
+    card.addEventListener("keydown", (event) => {
+      if (event.target !== card || !["Enter", " "].includes(event.key)) return;
+      event.preventDefault();
+      card.classList.toggle("is-selected");
+    });
+  });
 });

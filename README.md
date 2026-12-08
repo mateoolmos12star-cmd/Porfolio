@@ -1,53 +1,44 @@
-# Portfolio profesional - Harrison Olmos
+# Portafolio profesional — Harrison Mateo Olmos Forero
 
-Portafolio web personal para presentar mi perfil profesional, experiencia, habilidades, proyectos y canales de contacto.
+Portafolio bilingüe en español e inglés para presentar experiencia, habilidades, proyectos y hojas de vida imprimibles.
 
 ## Sitio publicado
 
-[Ver portfolio en GitHub Pages](https://mateoolmos12star-cmd.github.io/Porfolio/src/index.html)
+[Abrir el portafolio en GitHub Pages](https://mateoolmos12star-cmd.github.io/Porfolio/)
 
-## Contenido
-
-- Perfil profesional enfocado en operaciones, soporte tecnico, automatizacion y tecnologia.
-- Seccion de habilidades tecnicas y operativas.
-- Proyectos destacados, incluyendo automatizacion de reportes y generacion de archivos D93 TXT.
-- Experiencia profesional.
-- Accesos directos a CV, GitHub, LinkedIn, correo y WhatsApp.
-
-## Tecnologias
-
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
-## Estructura del proyecto
+## Estructura
 
 ```text
 .
-|-- assets/
-|   |-- docs/
-|   |   `-- Harrison_Olmos_CV_OnePage.pdf
-|   `-- foto_perfil.png
-|-- src/
-|   |-- index.html
-|   |-- js/
-|   |   `-- index.js
-|   `-- styles/
-|       `-- index.css
-`-- README.md
+├── index.html
+├── assets/
+│   ├── docs/Harrison_Olmos_CV_OnePage.pdf
+│   ├── cv_code/main.typ
+│   └── foto_perfil.png
+└── src/
+    ├── index.html
+    ├── cv-es.html
+    ├── cv-en.html
+    ├── js/index.js
+    └── styles/
+        ├── index.css
+        └── cv.css
 ```
 
 ## Ejecutar localmente
 
-Este proyecto es un sitio estatico. Para verlo localmente, abre el archivo:
+Desde la carpeta raíz del repositorio, inicia un servidor estático:
 
-```text
-src/index.html
+```sh
+python3 -m http.server 8000
 ```
 
-Tambien puedes usar la extension Live Server de Visual Studio Code para previsualizar los cambios mientras editas.
+Abre <http://localhost:8000/>. La página raíz dirige al portafolio dentro de `src/`, conservando las rutas de assets relativas.
 
-## Estado
+## Hojas de vida
 
-Proyecto en proceso de mejora y refactorizacion.
+Abre la sección de contacto o visita `src/cv-es.html` / `src/cv-en.html`. El botón **Guardar como PDF / Save as PDF** abre el diálogo de impresión del navegador; selecciona **Guardar como PDF** y tamaño de papel **A4**.
+
+## Publicar en GitHub Pages
+
+En **Settings → Pages**, selecciona la rama publicada y la carpeta raíz (`/(root)`). El archivo `index.html` de la raíz redirige a `src/index.html`. No se requiere proceso de compilación ni dependencias.
